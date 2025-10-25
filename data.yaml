@@ -1,0 +1,8 @@
+names:
+- with helmet
+- without helmet
+- rider
+- number plate
+nc: 4
+train: C:/Users/StrawHat/BikeWatch_-Violation-Detection-Penalty-Estimation_May_2024/dataset/train
+val: C:/Users/StrawHat/BikeWatch_-Violation-Detection-Penalty-Estimation_May_2024/dataset/val
